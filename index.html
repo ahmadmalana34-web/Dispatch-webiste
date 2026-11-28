@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PowersWheels Logistics — Reliable truck dispatch solutions, load booking assistance, rate negotiation, and freight coordination for owner-operators and carriers."
+    />
+    <title>
+      PowersWheels Logistics | Professional Truck Dispatch &amp; Freight
+      Management
+    </title>
+
+    <!-- Google Fonts: Plus Jakarta Sans / Manrope & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header class="header" id="header">
+      <div class="container header-container">
+        <!-- Custom SVG + Text Brand Logo -->
+        <a
+          href="#home"
+          class="brand-logo"
+          aria-label="PowersWheels Logistics Home"
+        >
+          <span class="logo-emblem" aria-hidden="true">
+            <svg
+              width="40"
+              height="40"
+              viewBox="0 0 44 44"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="44"
+                height="44"
+                rx="10"
+                fill="#FF7A1A"
+                fill-opacity="0.14"
+              />
+              <circle
+                cx="22"
+                cy="22"
+                r="14"
+                stroke="#FF7A1A"
+                stroke-width="3"
+              />
+              <circle cx="22" cy="22" r="5" fill="#FF7A1A" />
+              <path
+                d="M22 8V14M22 30V36M8 22H14M30 22H36M12.1 12.1L16.3 16.3M27.7 27.7L31.9 31.9M31.9 12.1L27.7 16.3M16.3 27.7L12.1 31.9"
+                stroke="#FFFFFF"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M4 35H40"
+                stroke="#FF7A1A"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-primary">Powers<span>Wheels</span></span>
+            <span class="logo-secondary">LOGISTICS</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="#fleet" class="nav-link">Our Fleet</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="#contact" class="nav-link">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-nav"
+            >Get a Free Quote</a
+          >
+          <button
+            class="hamburger-btn"
+            id="hamburgerBtn"
+            aria-label="Open Navigation Menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer & Backdrop -->
+      <div class="mobile-backdrop" id="mobileBackdrop"></div>
+      <aside
+        class="mobile-drawer"
+        id="mobileDrawer"
+        aria-label="Mobile Navigation"
+        aria-hidden="true"
+      >
+        <div class="mobile-drawer-header">
+          <a href="#home" class="brand-logo mobile-logo">
+            <span class="logo-emblem" aria-hidden="true">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 44 44"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="22"
+                  cy="22"
+                  r="14"
+                  stroke="#FF7A1A"
+                  stroke-width="3"
+                />
+                <circle cx="22" cy="22" r="5" fill="#FF7A1A" />
+                <path
+                  d="M22 8V14M22 30V36M8 22H14M30 22H36"
+                  stroke="#FFFFFF"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-primary">Powers<span>Wheels</span></span>
+              <span class="logo-secondary">LOGISTICS</span>
+            </span>
+          </a>
+          <button
+            class="mobile-close-btn"
+            id="mobileCloseBtn"
+            aria-label="Close Navigation Menu"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li>
+            <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+          </li>
+          <li><a href="#fleet" class="mobile-nav-link">Our Fleet</a></li>
+          <li>
+            <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+          </li>
+          <li><a href="#contact" class="mobile-nav-link">Contact Us</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="#contact" class="btn btn-primary btn-block mobile-cta"
+            >Get a Free Quote</a
+          >
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="hero" id="home">
+        <div
+          class="hero-bg"
+          role="img"
+          aria-label="American semi truck driving on an open highway"
+        ></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-badge hero-animate">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>Nationwide Freight Dispatch &amp; Logistics Support</span>
+            </div>
+
+            <h1 class="hero-title hero-animate">
+              Your Freight. Our Priority.
+              <span class="text-accent">Your Success.</span>
+            </h1>
+
+            <p class="hero-description hero-animate">
+              Reliable truck dispatch solutions designed to keep your business
+              moving. We help owner-operators and carriers find better loads,
+              maximize earnings, and focus on driving.
+            </p>
+
+            <div class="hero-cta-group hero-animate">
+              <a href="#contact" class="btn btn-primary btn-lg">
+                <span>Get Started Today</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="#services" class="btn btn-outline-light btn-lg">
+                <span>Explore Our Services</span>
+              </a>
+            </div>
+
+            <div class="hero-trust-strip hero-animate">
+              <div class="trust-item">
+                <i class="fa-solid fa-headset"></i>
+                <span>Reliable Dispatch Support</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true"></div>
+              <div class="trust-item">
+                <i class="fa-solid fa-route"></i>
+                <span>Carrier-Focused Solutions</span>
+              </div>
+              <div class="trust-divider" aria-hidden="true"></div>
+              <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Dedicated Dispatch Team</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT US SECTION ==================== -->
+      <section class="about section-padding" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media reveal">
+              <div class="about-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=80"
+                  alt="Commercial freight semi truck operating on a U.S. interstate highway"
+                  loading="lazy"
+                />
+                <div class="about-accent-card">
+                  <div class="accent-icon">
+                    <i class="fa-solid fa-compass"></i>
+                  </div>
+                  <div>
+                    <strong>Every Mile Matters</strong>
+                    <span>Structured back-office &amp; dispatch execution</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-content reveal">
+              <span class="section-eyebrow">About PowersWheels Logistics</span>
+              <h2 class="section-title">Moving Your Business Forward</h2>
+              <p class="section-lead">
+                At PowersWheels Logistics, we understand that every mile
+                matters. Our mission is to simplify freight operations by
+                providing dependable dispatch support, helping carriers find
+                suitable loads and manage their daily operations efficiently.
+              </p>
+              <p class="about-subtext">
+                Whether you operate a single truck or manage a growing fleet,
+                our dispatch specialists handle lane research, broker outreach,
+                and paperwork coordination so you stay focused safely on the
+                road ahead.
+              </p>
+
+              <div class="about-highlights">
+                <div class="highlight-card">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-user-check"></i>
+                  </div>
+                  <div class="highlight-text">
+                    <h3>Dedicated Dispatch Support</h3>
+                    <p>
+                      Personalized dispatch coordination tailored to your
+                      preferred lanes, schedule, and equipment type.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="highlight-card">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-comments"></i>
+                  </div>
+                  <div class="highlight-text">
+                    <h3>Reliable Communication</h3>
+                    <p>
+                      Clear, timely updates between drivers, brokers, and
+                      shippers from pickup to proof of delivery.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="highlight-card">
+                  <div class="highlight-icon">
+                    <i class="fa-solid fa-truck-moving"></i>
+                  </div>
+                  <div class="highlight-text">
+                    <h3>Carrier-Focused Solutions</h3>
+                    <p>
+                      Transparent freight selection built around your
+                      operational goals and equipment capabilities.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#services" class="btn btn-dark">
+                <span>Learn More</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section class="services section-padding bg-light" id="services">
+        <div class="container">
+          <div class="section-header text-center reveal">
+            <span class="section-eyebrow">What We Do</span>
+            <h2 class="section-title">Complete Dispatch Solutions</h2>
+            <p class="section-subtitle">
+              End-to-end freight coordination designed to streamline your daily
+              operations and keep your wheels turning smoothly.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <span class="service-num">01</span>
+              </div>
+              <h3>Truck Dispatching</h3>
+              <p>
+                Professional load searching and dispatch coordination for
+                carriers.
+              </p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+
+            <!-- Service 2 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-clipboard-check"></i>
+                </div>
+                <span class="service-num">02</span>
+              </div>
+              <h3>Load Booking Assistance</h3>
+              <p>
+                Helping carriers find suitable freight opportunities through
+                available load boards.
+              </p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+
+            <!-- Service 3 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-handshake"></i>
+                </div>
+                <span class="service-num">03</span>
+              </div>
+              <h3>Rate Negotiation</h3>
+              <p>
+                Supporting carriers in negotiating competitive rates with
+                brokers.
+              </p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+
+            <!-- Service 4 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <span class="service-num">04</span>
+              </div>
+              <h3>Route Planning</h3>
+              <p>Helping optimize routes and improve operational efficiency.</p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+
+            <!-- Service 5 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-headset"></i>
+                </div>
+                <span class="service-num">05</span>
+              </div>
+              <h3>Broker Communication</h3>
+              <p>Managing communication and coordinating shipment details.</p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+
+            <!-- Service 6 -->
+            <article class="service-card reveal">
+              <div class="service-card-top">
+                <div class="service-icon">
+                  <i class="fa-solid fa-file-invoice"></i>
+                </div>
+                <span class="service-num">06</span>
+              </div>
+              <h3>Administrative Support</h3>
+              <p>
+                Assisting with paperwork, carrier packets, rate confirmations,
+                and documentation.
+              </p>
+              <a href="#contact" class="service-link"
+                >Request Service <i class="fa-solid fa-chevron-right"></i
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HOW IT WORKS SECTION ==================== -->
+      <section class="how-it-works section-padding" id="how-it-works">
+        <div class="container">
+          <div class="section-header text-center reveal">
+            <span class="section-eyebrow">Workflow</span>
+            <h2 class="section-title">Simple Process. Smarter Dispatching.</h2>
+            <p class="section-subtitle">
+              From onboarding your equipment to coordinating each delivery, our
+              four-step workflow keeps everything structured and transparent.
+            </p>
+          </div>
+
+          <div class="process-timeline">
+            <div class="timeline-connector" aria-hidden="true"></div>
+
+            <!-- Step 01 -->
+            <div class="process-card reveal">
+              <div class="process-step-badge">Step 01</div>
+              <div class="process-icon">
+                <i class="fa-solid fa-plug-circle-check"></i>
+              </div>
+              <h3>Get Connected</h3>
+              <p>
+                Tell us about your truck, equipment, and operational
+                requirements.
+              </p>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="process-card reveal">
+              <div class="process-step-badge">Step 02</div>
+              <div class="process-icon">
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+              </div>
+              <h3>Find Loads</h3>
+              <p>
+                Our dispatch team searches for suitable freight opportunities.
+              </p>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="process-card reveal">
+              <div class="process-step-badge">Step 03</div>
+              <div class="process-icon">
+                <i class="fa-solid fa-file-signature"></i>
+              </div>
+              <h3>Negotiate &amp; Book</h3>
+              <p>We assist with broker communication and load coordination.</p>
+            </div>
+
+            <!-- Step 04 -->
+            <div class="process-card reveal">
+              <div class="process-step-badge">Step 04</div>
+              <div class="process-icon">
+                <i class="fa-solid fa-road"></i>
+              </div>
+              <h3>Keep Moving</h3>
+              <p>Stay informed while focusing on delivering your loads.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== OUR FLEET / EQUIPMENT CAROUSEL ==================== -->
+      <section class="fleet section-padding bg-light" id="fleet">
+        <div class="container">
+          <div class="fleet-header reveal">
+            <div>
+              <span class="section-eyebrow">Equipment Coverage</span>
+              <h2 class="section-title">
+                We Support Different Equipment Types
+              </h2>
+            </div>
+            <div class="carousel-controls">
+              <button
+                class="carousel-btn"
+                id="fleetPrevBtn"
+                aria-label="Previous Equipment Type"
+              >
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+              <button
+                class="carousel-btn"
+                id="fleetNextBtn"
+                aria-label="Next Equipment Type"
+              >
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="fleet-carousel-wrapper reveal" id="fleetCarouselWrapper">
+            <div class="fleet-track" id="fleetTrack">
+              <!-- Slide 1: Dry Van -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80"
+                    alt="White semi truck pulling a 53-foot dry van trailer"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Enclosed Freight</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Dry Van</h3>
+                  <p>
+                    Consistent year-round freight coordination for 53' enclosed
+                    trailers carrying palletized goods, retail cargo, and
+                    commercial shipments.
+                  </p>
+                  <a href="#contact" class="fleet-link" data-equipment="Dry Van"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+
+              <!-- Slide 2: Reefer -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+                    alt="Refrigerated reefer freight logistics distribution fleet"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Temperature Controlled</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Reefer</h3>
+                  <p>
+                    Time-sensitive dispatch support for refrigerated trailers
+                    hauling perishable produce, pharmaceuticals, and cold-chain
+                    freight.
+                  </p>
+                  <a href="#contact" class="fleet-link" data-equipment="Reefer"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+
+              <!-- Slide 3: Flatbed -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1501700493788-fa1a4fc9fe62?auto=format&fit=crop&w=800&q=80"
+                    alt="Heavy-duty flatbed semi truck on highway"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Open Deck</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Flatbed</h3>
+                  <p>
+                    Specialized open-deck load planning for construction
+                    materials, steel coils, lumber, and industrial machinery.
+                  </p>
+                  <a href="#contact" class="fleet-link" data-equipment="Flatbed"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+
+              <!-- Slide 4: Step Deck -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&fit=crop&w=800&q=80"
+                    alt="Commercial step deck heavy transport semi truck"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Drop Deck</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Step Deck</h3>
+                  <p>
+                    Targeted load sourcing for drop-deck trailers handling
+                    taller equipment, agricultural vehicles, and oversized
+                    industrial freight.
+                  </p>
+                  <a
+                    href="#contact"
+                    class="fleet-link"
+                    data-equipment="Step Deck"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+
+              <!-- Slide 5: Box Truck -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80"
+                    alt="Commercial straight box truck for regional freight delivery"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Straight Truck</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Box Truck</h3>
+                  <p>
+                    Agile regional and local freight coordination for 24' and
+                    26' straight trucks servicing commercial docks and expedited
+                    deliveries.
+                  </p>
+                  <a
+                    href="#contact"
+                    class="fleet-link"
+                    data-equipment="Box Truck"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+
+              <!-- Slide 6: Hotshot -->
+              <article class="fleet-card">
+                <div class="fleet-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+                    alt="Expedited highway transport truck moving urgent freight"
+                    loading="lazy"
+                  />
+                  <span class="fleet-tag">Expedited Gooseneck</span>
+                </div>
+                <div class="fleet-body">
+                  <h3>Hotshot</h3>
+                  <p>
+                    Fast-turnaround dispatch coordination for dually pickups and
+                    gooseneck trailers moving urgent partial and LTL freight.
+                  </p>
+                  <a href="#contact" class="fleet-link" data-equipment="Hotshot"
+                    >Learn More <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="carousel-dots"
+            id="fleetDots"
+            role="tablist"
+            aria-label="Equipment Carousel Pagination"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+      <section class="why-choose-us section-padding" id="why-us">
+        <div class="why-bg-shape" aria-hidden="true"></div>
+        <div class="container">
+          <div class="why-grid">
+            <div class="why-content reveal">
+              <span class="section-eyebrow eyebrow-light"
+                >The PowersWheels Advantage</span
+              >
+              <h2 class="section-title text-white">
+                Why Carriers Choose PowersWheels Logistics
+              </h2>
+              <p class="why-description">
+                We operate as an extension of your trucking business—combining
+                attentive communication, organized paperwork handling, and
+                proactive freight coordination.
+              </p>
+
+              <div class="benefits-grid">
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                  </div>
+                  <div>
+                    <h3>Dedicated Dispatch Professionals</h3>
+                    <p>
+                      Work directly with dispatchers who know your equipment and
+                      lane preferences.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                  </div>
+                  <div>
+                    <h3>Carrier-Focused Approach</h3>
+                    <p>
+                      Every load option is aligned with your schedule, home
+                      time, and operating needs.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-tower-broadcast"></i>
+                  </div>
+                  <div>
+                    <h3>Consistent Communication</h3>
+                    <p>
+                      Responsive check-ins and clear coordination throughout
+                      every stage of transit.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-sliders"></i>
+                  </div>
+                  <div>
+                    <h3>Flexible Dispatch Support</h3>
+                    <p>
+                      Adaptable scheduling designed for independent
+                      owner-operators and multi-truck fleets.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-gears"></i>
+                  </div>
+                  <div>
+                    <h3>Efficient Load Coordination</h3>
+                    <p>
+                      Structured booking workflows that help minimize
+                      unnecessary downtime between hauls.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="benefit-item">
+                  <div class="benefit-icon">
+                    <i class="fa-solid fa-folder-open"></i>
+                  </div>
+                  <div>
+                    <h3>Professional Documentation Assistance</h3>
+                    <p>
+                      Organized handling of carrier packets, rate confirmations,
+                      and broker setup forms.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="why-media reveal">
+              <div class="why-image-frame">
+                <img
+                  src="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=1000&q=80"
+                  alt="Modern American semi truck parked at dusk ready for dispatch"
+                  loading="lazy"
+                />
+                <div class="why-orange-bar" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS SECTION ==================== -->
+      <section class="testimonials section-padding bg-light" id="testimonials">
+        <div class="container">
+          <div class="section-header text-center reveal">
+            <span class="section-eyebrow">Carrier Feedback</span>
+            <h2 class="section-title">What Our Partners Say</h2>
+            <p class="section-subtitle">
+              Illustrative feedback demonstrating how owner-operators and
+              carrier partners collaborate with our dispatch team.
+            </p>
+            <p class="sample-disclaimer">
+              <i class="fa-solid fa-circle-info"></i> Sample carrier
+              testimonials provided for demonstration purposes.
+            </p>
+          </div>
+
+          <div class="testimonial-slider reveal" id="testimonialSlider">
+            <div class="testimonial-viewport">
+              <div class="testimonial-track" id="testimonialTrack">
+                <!-- Testimonial 1 -->
+                <article class="testimonial-card">
+                  <div class="testimonial-top">
+                    <div class="star-rating" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="sample-pill">Sample Review</span>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    “Having a dedicated dispatcher handle broker calls and
+                    carrier packets saved me hours every week. Communication is
+                    clear, and my weekly lane planning feels much more
+                    organized.”
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+                      alt="Portrait of Marcus Vance"
+                      loading="lazy"
+                    />
+                    <div>
+                      <strong>Marcus Vance</strong>
+                      <span>Owner-Operator • Dry Van (Sample)</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Testimonial 2 -->
+                <article class="testimonial-card">
+                  <div class="testimonial-top">
+                    <div class="star-rating" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="sample-pill">Sample Review</span>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    “PowersWheels Logistics keeps our three flatbed trucks
+                    well-coordinated across regional lanes. Their attention to
+                    rate confirmations and pickup details makes a noticeable
+                    difference.”
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80"
+                      alt="Portrait of Elena Rostova"
+                      loading="lazy"
+                    />
+                    <div>
+                      <strong>Elena Rostova</strong>
+                      <span>Carrier Partner • Flatbed Fleet (Sample)</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Testimonial 3 -->
+                <article class="testimonial-card">
+                  <div class="testimonial-top">
+                    <div class="star-rating" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="sample-pill">Sample Review</span>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    “Running reefer freight requires tight scheduling and
+                    reliable updates. Their dispatchers stay proactive with
+                    brokers so I can stay focused safely behind the wheel.”
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+                      alt="Portrait of Darnell Brooks"
+                      loading="lazy"
+                    />
+                    <div>
+                      <strong>Darnell Brooks</strong>
+                      <span>Owner-Operator • Reefer (Sample)</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="testimonial-controls">
+              <button
+                class="carousel-btn"
+                id="testimonialPrevBtn"
+                aria-label="Previous Testimonial"
+              >
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+              <div
+                class="carousel-dots"
+                id="testimonialDots"
+                role="tablist"
+                aria-label="Testimonial Pagination"
+              ></div>
+              <button
+                class="carousel-btn"
+                id="testimonialNextBtn"
+                aria-label="Next Testimonial"
+              >
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT / GET A QUOTE SECTION ==================== -->
+      <section class="contact section-padding" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- Left Info Panel -->
+            <div class="contact-info reveal">
+              <span class="section-eyebrow">Start Dispatching</span>
+              <h2 class="section-title">Let's Get Your Wheels Moving</h2>
+              <p class="contact-intro">
+                Share your truck specifications and preferred operating lanes.
+                Our dispatch coordinators will review your details and walk you
+                through our onboarding steps.
+              </p>
+
+              <div class="contact-cards">
+                <div class="contact-detail-card">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label">Email (Placeholder)</span>
+                    <a href="mailto:info@powerswheels.com" class="detail-value"
+                      >info@powerswheels.com</a
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-detail-card">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label">Phone (Placeholder)</span>
+                    <a href="tel:+10000000000" class="detail-value"
+                      >+1 (000) 000-0000</a
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-detail-card">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label"
+                      >Service Region (Placeholder)</span
+                    >
+                    <span class="detail-value">United States</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="placeholder-notice">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span
+                  >Note: Contact details displayed above are placeholder
+                  information for website demonstration.</span
+                >
+              </div>
+            </div>
+
+            <!-- Right Quote Form -->
+            <div class="contact-form-card reveal">
+              <h3>Request a Free Dispatch Quote</h3>
+              <p class="form-subtext">
+                Complete the fields below to validate your dispatch inquiry.
+              </p>
+
+              <form id="quoteForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fullName"
+                      >Full Name <span class="req">*</span></label
+                    >
+                    <input
+                      type="text"
+                      id="fullName"
+                      name="fullName"
+                      placeholder="e.g., John Miller"
+                      required
+                    />
+                    <small class="error-msg" id="fullNameError"></small>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="companyName"
+                      >Company Name <span class="req">*</span></label
+                    >
+                    <input
+                      type="text"
+                      id="companyName"
+                      name="companyName"
+                      placeholder="e.g., Miller Freight LLC"
+                      required
+                    />
+                    <small class="error-msg" id="companyNameError"></small>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="phoneNumber"
+                      >Phone Number <span class="req">*</span></label
+                    >
+                    <input
+                      type="tel"
+                      id="phoneNumber"
+                      name="phoneNumber"
+                      placeholder="e.g., +1 (555) 234-5678"
+                      required
+                    />
+                    <small class="error-msg" id="phoneNumberError"></small>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="emailAddress"
+                      >Email Address <span class="req">*</span></label
+                    >
+                    <input
+                      type="email"
+                      id="emailAddress"
+                      name="emailAddress"
+                      placeholder="e.g., dispatch@carrier.com"
+                      required
+                    />
+                    <small class="error-msg" id="emailAddressError"></small>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="truckType"
+                      >Truck Type <span class="req">*</span></label
+                    >
+                    <select id="truckType" name="truckType" required>
+                      <option value>Select Equipment Type</option>
+                      <option value="Dry Van">Dry Van</option>
+                      <option value="Reefer">Reefer</option>
+                      <option value="Flatbed">Flatbed</option>
+                      <option value="Step Deck">Step Deck</option>
+                      <option value="Box Truck">Box Truck</option>
+                      <option value="Hotshot">Hotshot</option>
+                    </select>
+                    <small class="error-msg" id="truckTypeError"></small>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="numTrucks"
+                      >Number of Trucks <span class="req">*</span></label
+                    >
+                    <input
+                      type="number"
+                      id="numTrucks"
+                      name="numTrucks"
+                      min="1"
+                      max="500"
+                      placeholder="e.g., 2"
+                      required
+                    />
+                    <small class="error-msg" id="numTrucksError"></small>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="message"
+                    >Message / Preferred Lanes <span class="req">*</span></label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell us about your preferred lanes, home time, or dispatch requirements..."
+                    required
+                  ></textarea>
+                  <small class="error-msg" id="messageError"></small>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                  <span>Request a Free Quote</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <div
+                  class="form-feedback"
+                  id="formFeedback"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="container">
+        <!-- Newsletter Banner -->
+        <div class="footer-newsletter">
+          <div class="newsletter-copy">
+            <h3>Stay Updated With Freight &amp; Dispatch Insights</h3>
+            <p>
+              Subscribe for operational tips, lane planning updates, and carrier
+              resources.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-input-group">
+              <label for="newsletterEmail" class="sr-only">Email Address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email address"
+                required
+              />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <small
+              class="newsletter-feedback"
+              id="newsletterFeedback"
+              role="status"
+              aria-live="polite"
+            ></small>
+          </form>
+        </div>
+
+        <!-- 4-Column Footer Grid -->
+        <div class="footer-grid">
+          <!-- Column 1 -->
+          <div class="footer-col">
+            <a
+              href="#home"
+              class="brand-logo footer-logo"
+              aria-label="PowersWheels Logistics Home"
+            >
+              <span class="logo-emblem" aria-hidden="true">
+                <svg
+                  width="38"
+                  height="38"
+                  viewBox="0 0 44 44"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    width="44"
+                    height="44"
+                    rx="10"
+                    fill="#FF7A1A"
+                    fill-opacity="0.16"
+                  />
+                  <circle
+                    cx="22"
+                    cy="22"
+                    r="14"
+                    stroke="#FF7A1A"
+                    stroke-width="3"
+                  />
+                  <circle cx="22" cy="22" r="5" fill="#FF7A1A" />
+                  <path
+                    d="M22 8V14M22 30V36M8 22H14M30 22H36"
+                    stroke="#FFFFFF"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 35H40"
+                    stroke="#FF7A1A"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <span class="logo-text">
+                <span class="logo-primary">Powers<span>Wheels</span></span>
+                <span class="logo-secondary">LOGISTICS</span>
+              </span>
+            </a>
+            <p class="footer-desc">
+              Dependable truck dispatch and freight management support built to
+              keep owner-operators and carriers moving forward with confidence.
+            </p>
+            <div class="social-links" aria-label="Social Media Links">
+              <a href="#contact" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#contact" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#contact" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#contact" aria-label="X Twitter"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#fleet">Equipment</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Truck Dispatching</a></li>
+              <li><a href="#services">Load Booking</a></li>
+              <li><a href="#services">Rate Negotiation</a></li>
+              <li><a href="#services">Route Planning</a></li>
+              <li><a href="#services">Broker Communication</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4 -->
+          <div class="footer-col">
+            <h4>Contact Information</h4>
+            <ul class="footer-contact-list">
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:info@powerswheels.com">info@powerswheels.com</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+10000000000">+1 (000) 000-0000</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>United States (Placeholder)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 PowersWheels Logistics. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a
+              href="#privacy-policy"
+              class="legal-modal-trigger"
+              data-modal="privacy"
+              >Privacy Policy</a
+            >
+            <span>&bull;</span>
+            <a
+              href="#terms-conditions"
+              class="legal-modal-trigger"
+              data-modal="terms"
+              >Terms &amp; Conditions</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Legal Information Modal (for Privacy Policy & Terms links) -->
+    <div
+      class="legal-modal"
+      id="legalModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="legalModalTitle"
+      aria-hidden="true"
+    >
+      <div class="legal-modal-backdrop" id="legalModalBackdrop"></div>
+      <div class="legal-modal-box">
+        <div class="legal-modal-header">
+          <h3 id="legalModalTitle">Privacy Policy</h3>
+          <button
+            class="legal-modal-close"
+            id="legalModalClose"
+            aria-label="Close Dialog"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="legal-modal-body" id="legalModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button
+      class="back-to-top"
+      id="backToTopBtn"
+      aria-label="Scroll back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
